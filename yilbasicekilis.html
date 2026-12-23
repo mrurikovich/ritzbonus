@@ -1,0 +1,1180 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+
+  <title>👑 RitzBet | 10.000.000 TL Ödüllü Yılbaşı Çekilişi</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold:#ffd447;
+      --text:#f7f9ff;
+      --muted:#c9d0dc;
+      --panel:rgba(0,0,0,.42);
+      --panel-2:rgba(0,0,0,.50);
+      --line:rgba(255,255,255,.16);
+    }
+
+    * {
+      box-sizing:border-box;
+    }
+
+    html,body {
+      width:100%;
+      max-width:100%;
+      min-height:100%;
+      margin:0;
+      overflow-x:hidden;
+    }
+
+    body {
+      background:transparent;
+      color:var(--text);
+      font-family:Inter,Arial,sans-serif;
+    }
+
+    .promo-overlay {
+      position:fixed;
+      inset:0;
+      width:100%;
+      max-width:100%;
+      display:flex;
+      align-items:stretch;
+      justify-content:center;
+      padding:0;
+      overflow:hidden;
+      background:transparent;
+    }
+
+    .promo-modal {
+      width:min(730px,100%);
+      max-width:100%;
+      height:100%;
+      position:relative;
+      overflow:hidden;
+      padding-right:9px;
+      background:transparent;
+    }
+
+    .promo-scroll {
+      width:100%;
+      max-width:100%;
+      height:100%;
+      overflow-y:auto;
+      overflow-x:hidden;
+      scrollbar-width:thin;
+      scrollbar-color:rgba(255,255,255,.26) rgba(255,255,255,.06);
+    }
+
+    .promo-scroll::-webkit-scrollbar {
+      width:6px;
+    }
+
+    .promo-scroll::-webkit-scrollbar-track {
+      border-radius:20px;
+      background:rgba(255,255,255,.06);
+    }
+
+    .promo-scroll::-webkit-scrollbar-thumb {
+      border:2px solid transparent;
+      border-radius:20px;
+      background:rgba(255,255,255,.26);
+      background-clip:padding-box;
+    }
+
+    .promo-scroll::-webkit-scrollbar-thumb:hover {
+      background:rgba(255,255,255,.45);
+      background-clip:padding-box;
+    }
+
+    .promo-scroll::-webkit-scrollbar-button {
+      display:none;
+      width:0;
+      height:0;
+    }
+
+    /* HERO */
+    .hero {
+      position:relative;
+      z-index:1;
+    }
+
+    .hero-media {
+      height:auto;
+      aspect-ratio:750 / 350;
+      overflow:hidden;
+      border-radius:15px 15px 0 0;
+      background:transparent;
+      box-shadow:0 18px 40px rgba(0,0,0,.22);
+    }
+
+    .hero-media img {
+      display:block;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      object-position:center;
+    }
+
+    .hero-media::after {
+      content:"";
+      position:absolute;
+      inset:0;
+      pointer-events:none;
+      background:linear-gradient(
+        180deg,
+        transparent 62%,
+        rgba(0,0,0,.26)
+      );
+    }
+
+    /* CONTENT */
+    .content {
+      position:relative;
+      z-index:1;
+      padding:36px 56px 28px;
+      overflow:hidden;
+      border-radius:0 0 15px 15px;
+      background:linear-gradient(
+        180deg,
+        var(--panel),
+        var(--panel-2)
+      );
+      -webkit-backdrop-filter:blur(10px);
+      backdrop-filter:blur(10px);
+      box-shadow:0 18px 40px rgba(0,0,0,.22);
+    }
+
+    .content::before {
+      content:"";
+      position:absolute;
+      inset:0;
+      pointer-events:none;
+      opacity:.20;
+      background:radial-gradient(
+        circle at 95% 85%,
+        #d4a522,
+        transparent 31%
+      );
+    }
+
+    .content > * {
+      position:relative;
+    }
+
+
+    /* YILBAŞI TEMASI */
+    .holiday-strip {
+      position:relative;
+      z-index:2;
+      margin:-1px 0 23px;
+      padding:10px 12px;
+      border:1px solid rgba(255,212,71,.28);
+      border-radius:9px;
+      background:linear-gradient(90deg,rgba(12,65,43,.78),rgba(0,0,0,.32),rgba(12,65,43,.78));
+      color:#f7e7ad;
+      text-align:center;
+      font-size:11px;
+      font-weight:900;
+      letter-spacing:1.5px;
+      text-shadow:0 1px 8px rgba(255,212,71,.18);
+    }
+
+    .promo-modal::after {
+      content:"";
+      position:absolute;
+      inset:0;
+      z-index:2;
+      pointer-events:none;
+      opacity:.22;
+      background-image:
+        radial-gradient(2px 2px at 18px 35px, rgba(255,255,255,.9) 50%, transparent 60%),
+        radial-gradient(2px 2px at 86px 112px, rgba(255,255,255,.8) 50%, transparent 60%),
+        radial-gradient(1.5px 1.5px at 145px 68px, rgba(255,255,255,.8) 50%, transparent 60%),
+        radial-gradient(2px 2px at 220px 155px, rgba(255,255,255,.8) 50%, transparent 60%);
+      background-size:260px 210px;
+      animation:winter-snow 18s linear infinite;
+    }
+
+    @keyframes winter-snow {
+      from { background-position:0 -210px; }
+      to { background-position:0 210px; }
+    }
+
+    /* ÜST BAŞLIK */
+    .eyebrow {
+      margin:0 0 9px;
+      color:var(--gold);
+      text-align:center;
+      font-size:12px;
+      font-weight:800;
+      letter-spacing:1.4px;
+      text-transform:uppercase;
+    }
+
+    .title {
+      margin:0 0 14px;
+      font-family:'Montserrat',sans-serif;
+      font-size:26px;
+      font-weight:900;
+      line-height:1.2;
+      text-align:center;
+      letter-spacing:.8px;
+      text-transform:uppercase;
+
+      background:linear-gradient(
+        90deg,
+        #ffd447,
+        #ffffff,
+        #ffd447
+      );
+
+      background-size:200% auto;
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      animation:shine 3s linear infinite;
+
+      filter:drop-shadow(
+        0px 3px 10px rgba(255,212,71,.45)
+      );
+    }
+
+    @keyframes shine {
+      to {
+        background-position:200% center;
+      }
+    }
+
+    .intro-text {
+      max-width:560px;
+      margin:0 auto 25px;
+      color:var(--muted);
+      text-align:center;
+      font-size:14px;
+      line-height:1.6;
+    }
+
+    /* TARİHLER */
+    .dates {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:10px;
+      max-width:560px;
+      margin:0 auto 27px;
+    }
+
+    .date-box {
+      padding:12px 15px;
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:10px;
+      background:rgba(0,0,0,.20);
+      text-align:center;
+    }
+
+    .date-label {
+      display:block;
+      margin-bottom:5px;
+      color:#b9c0cc;
+      font-size:10px;
+      font-weight:800;
+      letter-spacing:1px;
+      text-transform:uppercase;
+    }
+
+    .date-value {
+      color:var(--gold);
+      font-size:13px;
+      font-weight:800;
+    }
+
+
+    /* CANLI GERİ SAYIM */
+    .countdown {
+      max-width:560px;
+      margin:-10px auto 27px;
+      padding:16px 12px;
+      border:1px solid rgba(255,212,71,.32);
+      border-radius:12px;
+      background:linear-gradient(135deg,rgba(255,212,71,.10),rgba(0,0,0,.28));
+      text-align:center;
+      box-shadow:0 8px 24px rgba(0,0,0,.18);
+    }
+    .countdown-title {
+      margin:0 0 12px;
+      color:var(--gold);
+      font-size:12px;
+      font-weight:900;
+      letter-spacing:1.3px;
+      text-transform:uppercase;
+    }
+    .countdown-grid {
+      display:grid;
+      grid-template-columns:repeat(4,minmax(0,1fr));
+      gap:8px;
+    }
+    .countdown-unit {
+      padding:10px 4px 8px;
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:8px;
+      background:rgba(0,0,0,.30);
+    }
+    .countdown-number {
+      display:block;
+      color:#fff;
+      font-family:'Montserrat',sans-serif;
+      font-size:25px;
+      font-weight:900;
+      line-height:1.1;
+      font-variant-numeric:tabular-nums;
+    }
+    .countdown-label {
+      display:block;
+      margin-top:6px;
+      color:#c9d0dc;
+      font-size:9px;
+      font-weight:800;
+      letter-spacing:.8px;
+      text-transform:uppercase;
+    }
+    .countdown-ended {
+      color:var(--gold);
+      font-size:15px;
+      font-weight:900;
+    }
+    @media (max-width:560px) {
+      .countdown { margin:-7px auto 22px; padding:13px 8px; }
+      .countdown-grid { gap:5px; }
+      .countdown-unit { padding:9px 2px 7px; }
+      .countdown-number { font-size:20px; }
+      .countdown-label { font-size:8px; letter-spacing:.4px; }
+    }
+
+    /* DETAYLAR */
+    .details {
+      margin:0;
+      padding:0 4px;
+    }
+
+    .rule-group + .rule-group {
+      margin-top:24px;
+    }
+
+    .details h2 {
+      display:flex;
+      align-items:center;
+      gap:9px;
+      margin:0 0 14px;
+      padding:0 0 11px;
+      border-bottom:1px solid rgba(255,255,255,.16);
+      color:var(--gold);
+      font-size:18px;
+      font-weight:800;
+    }
+
+    /*
+      MERCEDES-BENZ YILDIZ İKONU
+      Önceki pembe ✦ yerine kullanılıyor.
+    */
+.ritz-logo {
+      width:28px;
+      height:28px;
+      display:inline-block;
+      object-fit:contain;
+      vertical-align:middle;
+      margin-right:6px;
+      filter:drop-shadow(0 2px 5px rgba(255,212,71,.22));
+    }
+/* ÖDÜLLER */
+    .prizes {
+      display:grid;
+      gap:10px;
+      margin:0;
+      padding:0;
+      list-style:none;
+    }
+
+    .prizes li {
+      padding:12px 15px;
+      border:1px solid rgba(255,255,255,.12);
+      border-radius:10px;
+      background:rgba(0,0,0,.20);
+      color:#e2e6ee;
+      font-size:13px;
+      line-height:1.5;
+    }
+
+    .prizes strong {
+      color:var(--gold);
+    }
+
+    /* KURALLAR */
+    .rules {
+      display:grid;
+      gap:10px;
+      margin:0;
+      padding:0 0 0 22px;
+      color:#e2e6ee;
+      font-size:13px;
+      line-height:1.55;
+    }
+
+    .rules li::marker {
+      color:var(--gold);
+    }
+
+    /* VURGULU ALAN */
+    .highlight {
+      margin:0;
+      padding:15px 17px;
+      border:1px solid rgba(255,212,71,.25);
+      border-radius:10px;
+      background:rgba(255,212,71,.07);
+      color:#e2e6ee;
+      text-align:center;
+      font-size:13px;
+      line-height:1.6;
+    }
+
+    .highlight strong {
+      color:var(--gold);
+    }
+
+    /* BİLET BUTONU */
+    .ticket-button {
+      display:block;
+      width:100%;
+      max-width:440px;
+      margin:4px auto 0;
+      padding:13px 18px;
+      border:1px solid rgba(255,212,71,.45);
+      border-radius:10px;
+
+      background:linear-gradient(
+        90deg,
+        #ffd447,
+        #fff0a1,
+        #ffd447
+      );
+
+      background-size:200% auto;
+
+      color:#111;
+      text-align:center;
+      text-decoration:none;
+      font-size:13px;
+      font-weight:900;
+      letter-spacing:.2px;
+
+      box-shadow:
+        0 8px 22px rgba(255,212,71,.18);
+
+      transition:
+        background-position .25s ease,
+        transform .25s ease,
+        box-shadow .25s ease;
+    }
+
+    .ticket-button:hover {
+      background-position:100% center;
+      transform:translateY(-1px);
+      box-shadow:
+        0 10px 26px rgba(255,212,71,.28);
+    }
+
+    /* ALT BİLGİ */
+    .footnote {
+      margin:21px 0 0;
+      padding:14px 0 0;
+      border-top:1px solid rgba(255,255,255,.13);
+      color:#b9c0cc;
+      text-align:center;
+      font-size:10px;
+      line-height:1.5;
+    }
+
+    /* MOBİL */
+    @media (max-width:560px) {
+
+      .promo-overlay {
+        padding:0;
+      }
+
+      .promo-modal {
+        width:100%;
+      }
+
+      .hero-media {
+        height:auto;
+        aspect-ratio:750 / 350;
+        border-radius:0;
+      }
+
+      .hero-media img {
+        height:100%;
+        min-height:0;
+        object-fit:cover;
+      }
+
+      .content {
+        padding:31px 20px 26px;
+      }
+
+      .title {
+        font-size:20px;
+      }
+
+      .intro-text {
+        font-size:13px;
+        margin-bottom:22px;
+      }
+
+      .dates {
+        gap:8px;
+      }
+
+      .date-box {
+        padding:11px 7px;
+      }
+
+      .date-value {
+        font-size:11px;
+      }
+
+      .details h2 {
+        font-size:16px;
+      }
+.rules,
+      .prizes li,
+      .highlight {
+        font-size:12px;
+      }
+
+      .ticket-button {
+        font-size:12px;
+      }
+    }
+
+    /* GİRİŞ ANİMASYONU */
+    @media (prefers-reduced-motion:no-preference) {
+
+      .promo-modal {
+        animation:enter .42s cubic-bezier(.2,.8,.25,1) both;
+      }
+
+      @keyframes enter {
+
+        from {
+          opacity:0;
+          transform:translateY(14px) scale(.98);
+        }
+
+        to {
+          opacity:1;
+          transform:none;
+        }
+
+      }
+    }
+  
+    /* ===== PREMIUM NEW YEAR REDESIGN ===== */
+    :root {
+      --gold:#f6d77a;
+      --gold-bright:#fff0b2;
+      --evergreen:#082b20;
+      --evergreen-2:#0d4531;
+      --wine:#6d1827;
+      --text:#fffaf0;
+      --muted:#e0d8c8;
+      --panel:rgba(5,25,19,.92);
+      --panel-2:rgba(7,35,26,.96);
+      --line:rgba(246,215,122,.24);
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(26,105,70,.32), transparent 48%),
+        #041b14;
+    }
+
+    .promo-overlay {
+      background:
+        radial-gradient(circle at 8% 12%, rgba(246,215,122,.12), transparent 18%),
+        radial-gradient(circle at 92% 28%, rgba(165,35,55,.13), transparent 20%),
+        linear-gradient(145deg,#03170f,#09291e 55%,#041910);
+    }
+
+    .promo-modal {
+      width:min(760px,100%);
+      padding:0 8px 8px;
+      background:linear-gradient(135deg,rgba(246,215,122,.65),rgba(246,215,122,.08) 18%,rgba(246,215,122,.22) 82%,rgba(246,215,122,.55));
+      border-radius:20px;
+      box-shadow:0 24px 80px rgba(0,0,0,.52),0 0 42px rgba(246,215,122,.08);
+    }
+
+    .promo-scroll {
+      border-radius:15px;
+      background:#061d15;
+    }
+
+    .hero-media {
+      position:relative;
+      aspect-ratio:750 / 350;
+      border-radius:14px 14px 0 0;
+      box-shadow:0 16px 36px rgba(0,0,0,.35);
+    }
+
+    .hero-media::before {
+      content:"";
+      position:absolute;
+      z-index:2;
+      inset:0 0 auto;
+      height:34px;
+      pointer-events:none;
+      background:
+        radial-gradient(circle at 12px 7px,#f8e4a0 0 2px,transparent 3px),
+        radial-gradient(circle at 42px 10px,#b52d42 0 3px,transparent 4px),
+        radial-gradient(circle at 72px 7px,#f8e4a0 0 2px,transparent 3px),
+        radial-gradient(circle at 102px 10px,#1b9a62 0 3px,transparent 4px);
+      background-size:120px 24px;
+      opacity:.9;
+    }
+
+    .hero-media::after {
+      background:linear-gradient(180deg,rgba(2,20,13,.04) 40%,rgba(2,20,13,.62));
+    }
+
+    .content {
+      padding:34px 48px 34px;
+      border:1px solid rgba(246,215,122,.22);
+      border-top:0;
+      border-radius:0 0 14px 14px;
+      background:
+        radial-gradient(ellipse at 50% 0%,rgba(20,103,66,.25),transparent 48%),
+        linear-gradient(180deg,rgba(7,39,28,.98),rgba(3,23,17,.99));
+      -webkit-backdrop-filter:none;
+      backdrop-filter:none;
+      box-shadow:inset 0 1px rgba(255,255,255,.06);
+    }
+
+    .content::before {
+      opacity:.28;
+      background:
+        radial-gradient(circle at 3% 5%,rgba(246,215,122,.16),transparent 19%),
+        radial-gradient(circle at 97% 88%,rgba(176,37,54,.16),transparent 22%);
+    }
+
+    .holiday-strip {
+      margin:0 auto 19px;
+      max-width:430px;
+      padding:10px 16px;
+      border:1px solid rgba(246,215,122,.42);
+      border-radius:999px;
+      background:linear-gradient(90deg,rgba(111,24,39,.88),rgba(9,69,47,.94),rgba(111,24,39,.88));
+      color:#ffedb0;
+      box-shadow:0 8px 24px rgba(0,0,0,.22),inset 0 1px rgba(255,255,255,.12);
+      letter-spacing:2px;
+    }
+
+    .eyebrow {
+      color:#f1d78d;
+      letter-spacing:2.2px;
+      font-size:11px;
+    }
+
+    .title {
+      max-width:620px;
+      margin:0 auto 15px;
+      font-size:clamp(23px,4vw,32px);
+      line-height:1.16;
+      letter-spacing:.35px;
+      background:linear-gradient(180deg,#fff6d4 0%,#f6d77a 48%,#c99a3b 100%);
+      background-size:100% 100%;
+      -webkit-background-clip:text;
+      filter:drop-shadow(0 3px 14px rgba(246,215,122,.22));
+      animation:none;
+    }
+
+    .intro-text {
+      max-width:570px;
+      margin-bottom:24px;
+      color:#e5e4d8;
+      font-size:14px;
+      line-height:1.75;
+    }
+
+    .intro-text strong { color:#ffe6a0; }
+
+    .dates {
+      max-width:570px;
+      gap:12px;
+      margin-bottom:24px;
+    }
+
+    .date-box {
+      position:relative;
+      overflow:hidden;
+      padding:15px 12px;
+      border:1px solid rgba(246,215,122,.24);
+      border-radius:12px;
+      background:linear-gradient(145deg,rgba(255,255,255,.075),rgba(0,0,0,.15));
+      box-shadow:inset 0 1px rgba(255,255,255,.05),0 8px 20px rgba(0,0,0,.12);
+    }
+
+    .date-box::before {
+      content:"✦";
+      position:absolute;
+      top:7px;
+      right:10px;
+      color:rgba(246,215,122,.42);
+      font-size:13px;
+    }
+
+    .date-label { color:#c6b98f; }
+    .date-value { color:#ffe6a0; }
+
+    .countdown {
+      max-width:570px;
+      margin:0 auto 30px;
+      padding:19px 16px 17px;
+      border:1px solid rgba(246,215,122,.42);
+      border-radius:15px;
+      background:
+        linear-gradient(120deg,rgba(111,24,39,.32),transparent 42%,rgba(11,92,58,.38)),
+        rgba(1,16,11,.72);
+      box-shadow:0 12px 30px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.07);
+    }
+
+    .countdown-title {
+      color:#ffe7a1;
+      font-size:12px;
+      letter-spacing:2px;
+    }
+
+    .countdown-unit {
+      padding:12px 4px 10px;
+      border:1px solid rgba(246,215,122,.18);
+      border-radius:10px;
+      background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(0,0,0,.28));
+    }
+
+    .countdown-number {
+      color:#fff4d0;
+      font-size:clamp(22px,4vw,29px);
+      text-shadow:0 2px 12px rgba(246,215,122,.18);
+    }
+
+    .countdown-label { color:#c9c0a8; }
+
+    .details { padding:0 2px; }
+
+    .rule-group + .rule-group {
+      margin-top:25px;
+      padding-top:23px;
+      border-top:1px solid rgba(246,215,122,.13);
+    }
+
+    .details h2 {
+      gap:10px;
+      margin-bottom:15px;
+      padding-bottom:12px;
+      border-bottom:1px solid rgba(246,215,122,.22);
+      color:#f6d77a;
+      font-size:18px;
+      letter-spacing:.2px;
+    }
+
+    .details h2::before {
+      content:"✦";
+      color:#b72c42;
+      font-size:15px;
+      text-shadow:0 0 10px rgba(183,44,66,.35);
+    }
+
+    .prizes {
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:11px;
+    }
+
+    .prizes li {
+      position:relative;
+      min-height:82px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      padding:13px 8px;
+      border:1px solid rgba(246,215,122,.22);
+      border-radius:12px;
+      background:
+        linear-gradient(145deg,rgba(255,255,255,.075),rgba(0,0,0,.18)),
+        rgba(4,34,24,.65);
+      color:#fff4d0;
+      text-align:center;
+      font-size:14px;
+      line-height:1.45;
+      box-shadow:0 7px 18px rgba(0,0,0,.12),inset 0 1px rgba(255,255,255,.04);
+      transition:transform .2s ease,border-color .2s ease,background .2s ease;
+    }
+
+    .prizes li:first-child {
+      grid-column:span 3;
+      min-height:104px;
+      border-color:rgba(246,215,122,.62);
+      background:
+        radial-gradient(ellipse at 50% 0%,rgba(246,215,122,.22),transparent 70%),
+        linear-gradient(135deg,rgba(111,24,39,.55),rgba(8,67,45,.9));
+      box-shadow:0 10px 28px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.1);
+    }
+
+    .prizes li:first-child strong { font-size:12px; }
+    .prizes li:first-child br + * { font-size:25px; }
+
+    .prizes li strong {
+      display:block;
+      color:#e6c66f;
+      font-size:11px;
+      letter-spacing:.5px;
+      text-transform:uppercase;
+    }
+
+    .rules {
+      gap:12px;
+      padding-left:25px;
+      color:#e9e6dc;
+      line-height:1.7;
+    }
+
+    .rules li::marker { color:#e7c66e; }
+    .rules strong { color:#ffe6a0; }
+
+    .ticket-button {
+      max-width:460px;
+      padding:15px 20px;
+      border:1px solid #ffedb0;
+      border-radius:999px;
+      background:linear-gradient(105deg,#a51f36 0%,#e4bd61 48%,#0c6b43 100%);
+      background-size:200% 100%;
+      color:#fffdf5;
+      font-size:13px;
+      letter-spacing:.5px;
+      text-shadow:0 1px 3px rgba(0,0,0,.38);
+      box-shadow:0 10px 28px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.35);
+    }
+
+    .ticket-button:hover {
+      background-position:100% center;
+      transform:translateY(-2px);
+      box-shadow:0 13px 30px rgba(0,0,0,.32);
+    }
+
+    .footnote {
+      border-top:1px solid rgba(246,215,122,.18);
+      color:#c7c0ad;
+    }
+
+    /* Discreet snowfall overlay */
+    .promo-modal::after {
+      content:"";
+      position:absolute;
+      inset:0;
+      z-index:3;
+      pointer-events:none;
+      opacity:.22;
+      background-image:
+        radial-gradient(2px 2px at 18px 35px,rgba(255,255,255,.9) 50%,transparent 60%),
+        radial-gradient(1.5px 1.5px at 86px 112px,rgba(255,255,255,.85) 50%,transparent 60%),
+        radial-gradient(2px 2px at 145px 68px,rgba(255,255,255,.8) 50%,transparent 60%),
+        radial-gradient(1.5px 1.5px at 220px 155px,rgba(255,255,255,.8) 50%,transparent 60%);
+      background-size:260px 210px;
+      animation:winter-snow 22s linear infinite;
+    }
+
+    @keyframes winter-snow {
+      from { background-position:0 -210px; }
+      to { background-position:0 210px; }
+    }
+
+    @media (max-width:560px) {
+      .promo-modal { padding:0 4px 4px; border-radius:0; }
+      .promo-scroll { border-radius:0; }
+      .content { padding:27px 17px 25px; }
+      .holiday-strip { margin-bottom:16px; font-size:10px; }
+      .title { font-size:21px; }
+      .intro-text { font-size:12px; line-height:1.7; }
+      .prizes { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+      .prizes li { min-height:76px; font-size:12px; }
+      .prizes li:first-child { grid-column:span 2; min-height:96px; }
+      .prizes li:first-child br + * { font-size:23px; }
+      .countdown { padding:15px 9px 13px; }
+      .countdown-unit { padding:10px 2px 8px; }
+      .rule-group + .rule-group { margin-top:21px; padding-top:19px; }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      .promo-modal::after { animation:none; }
+      .prizes li,.ticket-button { transition:none; }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="promo-overlay">
+
+    <main class="promo-modal">
+
+      <div class="promo-scroll">
+
+        <!-- =====================================================
+             HERO
+        ====================================================== -->
+
+        <section class="hero">
+
+          <div class="hero-media">
+
+            <img
+              src="https://umydirect.cc/ri/eQ1zoN36A04JTN-9hM0TIROGsLYoKCxk_xYc7rtoSqw.webp"
+              alt="RitzBet 10.000.000 TL Ödüllü Yılbaşı Dev Çekilişi"
+            >
+
+          </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             ANA İÇERİK
+        ====================================================== -->
+
+        <section class="content">
+
+          <div class="holiday-strip">🎄 ✦ MUTLU YILLAR ✦ ❄️</div>
+
+          <p class="eyebrow">🎄 RİTZBET YILBAŞI ÖZEL ÇEKİLİŞİ ❄️</p>
+
+          <h1 class="title">
+            10.000.000 TL ÖDÜLLÜ YILBAŞI DEV ÇEKİLİŞİ
+          </h1>
+
+          <p class="intro-text">
+            RitzBet’in düzenlediği
+            <strong>Yılbaşı Dev Çekilişi</strong> başladı! 🤩
+            <strong>10.000.000 TL ödül havuzuyla</strong>
+            yeni yıla büyük ödüllerle girme şansını kaçırma!
+          </p>
+
+
+          <!-- =====================================================
+               TARİHLER
+          ====================================================== -->
+
+          <div class="dates">
+
+            <div class="date-box">
+
+              <span class="date-label">
+                Başlangıç
+              </span>
+
+              <span class="date-value">
+                23 Aralık 2026 - 00:00
+              </span>
+
+            </div>
+
+
+            <div class="date-box">
+
+              <span class="date-label">
+                Bitiş
+              </span>
+
+              <span class="date-value">
+                7 Ocak 2027 - 00:00
+              </span>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="countdown" aria-label="Kampanyanın bitmesine kalan süre">
+            <p class="countdown-title">⏳ Bitişe Kalan Süre</p>
+            <div class="countdown-grid" id="countdown-grid">
+              <div class="countdown-unit"><span class="countdown-number" id="cd-days">--</span><span class="countdown-label">Gün</span></div>
+              <div class="countdown-unit"><span class="countdown-number" id="cd-hours">--</span><span class="countdown-label">Saat</span></div>
+              <div class="countdown-unit"><span class="countdown-number" id="cd-minutes">--</span><span class="countdown-label">Dakika</span></div>
+              <div class="countdown-unit"><span class="countdown-number" id="cd-seconds">--</span><span class="countdown-label">Saniye</span></div>
+            </div>
+          </div>
+
+          <section class="details">
+
+
+            <!-- =================================================
+                 DEV ÖDÜLLER
+            ================================================== -->
+
+            <div class="rule-group">
+
+              <h2>
+
+                Dev Ödüller
+
+              </h2>
+
+
+              <ul class="prizes">
+                <li><strong>1 Kişiye</strong><br>3.000.000 TL</li>
+                <li><strong>1 Kişiye</strong><br>2.000.000 TL</li>
+                <li><strong>1 Kişiye</strong><br>1.000.000 TL</li>
+                <li><strong>1 Kişiye</strong><br>250.000 TL</li>
+                <li><strong>4 Kişiye</strong><br>100.000 TL</li>
+                <li><strong>10 Kişiye</strong><br>50.000 TL</li>
+                <li><strong>25 Kişiye</strong><br>20.000 TL</li>
+                <li><strong>150 Kişiye</strong><br>5.000 TL</li>
+                <li><strong>250 Kişiye</strong><br>4.000 TL</li>
+              </ul>
+
+            </div>
+
+
+            <!-- =================================================
+                 ÇEKİLİŞ BİLETİ
+            ================================================== -->
+
+            <div class="rule-group">
+
+              <h2>
+
+                Çekiliş Bileti Nasıl Kazanılır?
+
+              </h2>
+
+
+              <ul class="rules">
+                <li>Her <strong>1.000 ₺ yatırımınıza 1 çekiliş bileti</strong> kazanırsınız.</li>
+                <li>Yatırım sonrasında biletleriniz <strong>otomatik olarak hesabınıza tanımlanır.</strong></li>
+                <li>Tek bir yatırım işleminden en fazla <strong>999 bilet</strong> kazanabilirsiniz.</li>
+              </ul>
+
+            </div>
+
+
+            <!-- =================================================
+                 BİLET KONTROL
+            ================================================== -->
+
+            <div class="rule-group">
+
+              <h2>
+
+                Biletlerini Kontrol Et
+
+              </h2>
+
+
+              <a
+                class="ticket-button"
+                href="https://rrgir.com/cekilis1"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                🎟️ RİTZBET ÇEKİLİŞİ DURUMUM
+              </a>
+
+            </div>
+
+
+            <!-- =================================================
+                 KAPANIŞ
+            ================================================== -->
+
+            <div class="rule-group">
+
+              <div class="highlight">
+
+                <strong>
+                  Şansını dene, çekilişe katıl ve
+                  RitzBet’in büyük ödül heyecanına ortak ol!
+                </strong>
+
+                🤩👑
+
+              </div>
+
+            </div>
+
+
+          </section>
+
+
+          <!-- =====================================================
+               FOOTER NOTU
+          ====================================================== -->
+
+          <p
+            class="footnote"
+            id="kampanya-detaylari"
+          >
+            RitzBet kampanya şartlarını değiştirme veya
+            sonlandırma hakkını saklı tutar.
+          </p>
+
+        </section>
+
+      </div>
+
+    </main>
+
+  </div>
+
+
+  <script>
+    (function () {
+      // Bitiş tarihi: 7 Ocak 2027, saat 00:00 (ziyaretçinin yerel saati).
+      var endTime = new Date(2027, 0, 7, 0, 0, 0).getTime();
+
+      var daysEl = document.getElementById("cd-days");
+      var hoursEl = document.getElementById("cd-hours");
+      var minutesEl = document.getElementById("cd-minutes");
+      var secondsEl = document.getElementById("cd-seconds");
+      var gridEl = document.getElementById("countdown-grid");
+      var titleEl = document.querySelector(".countdown-title");
+
+      function updateCountdown() {
+        var remaining = endTime - Date.now();
+
+        if (remaining <= 0) {
+          gridEl.innerHTML = '<div class="countdown-ended" style="grid-column:1/-1">KAMPANYA SONA ERDİ</div>';
+          titleEl.textContent = "⏳ Geri Sayım Tamamlandı";
+          clearInterval(timer);
+          return;
+        }
+
+        var days = Math.floor(remaining / 86400000);
+        var hours = Math.floor((remaining % 86400000) / 3600000);
+        var minutes = Math.floor((remaining % 3600000) / 60000);
+        var seconds = Math.floor((remaining % 60000) / 1000);
+
+        daysEl.textContent = String(days).padStart(2, "0");
+        hoursEl.textContent = String(hours).padStart(2, "0");
+        minutesEl.textContent = String(minutes).padStart(2, "0");
+        secondsEl.textContent = String(seconds).padStart(2, "0");
+      }
+
+      updateCountdown();
+      var timer = setInterval(updateCountdown, 1000);
+    })();
+  </script>
+
+</body>
+</html>
